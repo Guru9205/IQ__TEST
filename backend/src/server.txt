@@ -1,0 +1,19 @@
+// import dotenv from "dotenv";
+// dotenv.config();
+
+// import express from "express";
+// import { ENV } from "./lib/env.js";
+// import { js } from '@eslint/js';
+
+// const app = express();
+
+
+
+// console.log(ENV.PORT);
+// console.log(ENV.DB_URL);
+
+// app.get("/", (req, res) => {
+//     res.status(200).json({ msg: "sucess blaaaaaaaaarun api123"});
+// });
+
+// app.listen(ENV.PORT, () => console.log("server running on port:", ENV.PORT));
